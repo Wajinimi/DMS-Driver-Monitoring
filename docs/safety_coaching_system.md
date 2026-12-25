@@ -36,17 +36,6 @@ contribution[b] = exposure[b] × weight[b]
 
 Example weights (placeholder — i will add citations in `safety_score_weights.md`):
 
-| Behavior | Weight (pts per second or per normalized unit) |
-|----------|-----------------------------------------------|
-| phone | 10 |
-| microsleep / eyes closed >2s | 20 |
-| looking_away | 8 |
-| smoking | 4 |
-| yawning | 5 |
-| eating | 3 |
-| drinking | 2 |
-
-*Until my Nigerian taxonomy is final, i will map my current classes (eat, magazine, …) to these weights.*
 
 ### Step 2 Total risk points
 
@@ -85,7 +74,7 @@ Driver week totals (exposure in **minutes** × weight per minute):
 | phone | 2.0 | 10 | 20 |
 | looking_away | 3.0 | 8 | 24 |
 | eating | 1.5 | 3 | 4.5 |
-| smoking | 0.5 | 4 | 2 |
+| drinking | 1.5 | 3 | 2 |
 | **Total risk** | | | **50.5** |
 
 ```text
