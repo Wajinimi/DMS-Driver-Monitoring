@@ -1,3 +1,4 @@
+## Dele, if you are seeing this, kindly ignore, the scripts and pipeline are on the Second Mac for the latest version
 # DMS — Driver Monitoring System
 
 PyTorch pipeline: webcam → Swin3D → state smoothing → live alerts → SQLite → dashboard.
@@ -13,4 +14,4 @@ python3 run_dashboard.py   # http://127.0.0.1:5050
 
 Set `pytorch.device` in `config.yaml`: `mps` (Apple GPU), `cuda` (NVIDIA), or `cpu`.
 
-See [docs/SETUP_NEW_LAPTOP.md](docs/SETUP_NEW_LAPTOP.md) for moving to another machine.
+
