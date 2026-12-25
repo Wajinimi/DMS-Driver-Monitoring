@@ -1,3 +1,5 @@
+## Dele, If you are seeing this, kindly ignore, the pipeline and script is on the second Mac.
+
 # Driver Safety Score & Coaching System (Phase 9+)
 
 **My Decision :** **Hybrid scoring** : weighted contributions internally, displayed as **Safety Score /100**.
@@ -153,7 +155,7 @@ Phase 8  Dashboard — score gauge, weekly report, trends
 |-------|------|--------|
 | 9 | Safety Score Engine | ✅ Done |
 | 10 | Recommendation + personal baselines | ✅ Done |
-| 11 | Dashboard score & weekly report UI | ⬜ |
+| 11 | Dashboard score & weekly report UI | ✅ Done|
 
 ---
 
